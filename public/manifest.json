@@ -1,0 +1,17 @@
+{
+  "name": "MyFit — Fitness Coaching & Client App",
+  "short_name": "MyFit",
+  "start_url": "/mobile.html",
+  "display": "standalone",
+  "background_color": "#2B3044",
+  "theme_color": "#F25C43",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
