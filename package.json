@@ -1,30 +1,16 @@
 {
-  "name": "myfit",
+  "name": "myfit-monorepo",
   "private": true,
-  "version": "1.0.0",
-  "type": "module",
+  "version": "2.0.0",
+  "description": "MyFit — Separate Backend (Node + PostgreSQL + SSE) & Frontend (React + Vite + Web & Mobile)",
   "scripts": {
-    "dev:server": "node server/index.js",
-    "dev:web": "vite",
-    "dev": "node server/dev.js",
-    "build": "vite build",
-    "start": "node server/index.js",
-    "seed": "node server/seed.js --force"
-  },
-  "dependencies": {
-    "lucide-react": "^0.469.0",
-    "pg": "^8.23.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.5",
-    "@vitejs/plugin-react": "^4.3.4",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.49",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.5"
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start:backend": "npm --prefix backend start",
+    "migrate": "npm --prefix backend run migrate",
+    "seed": "npm --prefix backend run seed",
+    "seed:reset": "npm --prefix backend run seed:reset"
   }
 }

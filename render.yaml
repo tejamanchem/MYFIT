@@ -1,0 +1,22 @@
+# Free-tier Render Blueprint for MyFit Backend
+# Deploy Frontend separately on Vercel / Netlify / Cloudflare Pages pointing VITE_API_BASE_URL to this service URL
+services:
+  - type: web
+    name: myfit-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_URL_UNPOOLED
+        sync: false
+      - key: FRONTEND_ORIGINS
+        sync: false
+      - key: AUTH_SECRET
+        generateValue: true
